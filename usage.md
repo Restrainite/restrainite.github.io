@@ -14,6 +14,7 @@ You can download the latest Restrainite.dll from [Releases](https://github.com/R
 
 1. Install either [MonkeyLoader](https://github.com/ResoniteModdingGroup/MonkeyLoader.GamePacks.ResoniteModLoader) or
    [ResoniteModLoader](https://github.com/resonite-modding-group/ResoniteModLoader).
+   - Restrainite 4.0.0 and newer require ResoniteModLoader 5.0.4 or newer.
 2. Place [Restrainite.dll](https://github.com/Restrainite/Restrainite/releases/latest/download/Restrainite.dll) into your 
    `rml_mods` folder. This folder should be at `C:\Program Files (x86)\Steam\steamapps\common\Resonite\rml_mods` for a 
    default install. You can create it, if it's missing.
@@ -142,15 +143,15 @@ For certain features (marked with **[+ float]** on the [features page](features.
 a `DynamicValueVariable<float>` component with the same name, to set a value. 
 Unless otherwise noted, the smallest value is used, if more than one exists.
 
-For certain features (marked with **[+ Chirality?>]** on the [features page](features.html)), it's also possible to add
+For certain features (marked with **[+ Chirality?]** on the [features page](features.html)), it's also possible to add
 a `DynamicValueVariable<Chirality?>` component with the same name, to set a value.
 If the value is null, it applies to both sides. If the value is left or right, it only applies to the respective side.
 
-For certain features (marked with **[+ AvatarAnchor>]** on the [features page](features.html)), it's also possible to add
+For certain features (marked with **[+ AvatarAnchor]** on the [features page](features.html)), it's also possible to add
 a `DynamicReferenceVariable<AvatarAnchor>` component with the same name, to set a value. If more than one of these
 exists, a random one is selected. If the user is already in one of the anchors, he will not be moved.
 
-For certain features (marked with **[+ VoiceMode>]** on the [features page](features.html)), it's also possible to add
+For certain features (marked with **[+ VoiceMode]** on the [features page](features.html)), it's also possible to add
 a `DynamicValueVariable<VoiceMode>` component with the same name, to set a value. 
 Unless otherwise noted, the smallest value is used, if more than one exists.
 
